@@ -1,0 +1,7 @@
+#!/usr/bin/env bash
+#MISE description="Compile C source files to binaries"
+
+mkdir -p ./build
+
+gcc -framework Carbon -o ./build/GetCurrentKeyModifiers ./src/GetCurrentKeyModifiers.c
+gcc -framework Carbon -o ./build/GetCapsLockStatus ./src/GetCapsLockStatus.c
